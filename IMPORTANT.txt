@@ -1,0 +1,12 @@
+// Information
+This is an application where you can autoclick ect.
+
+// Help
+If you need help contact us using: noxxi2d@gmail.com
+
+// Antivirus Checkers
+If you think this application is a virus, check out virus total online at this link to see the results: https://www.virustotal.com/gui/file/4e422395c3d69f671751ab64b3f262d1386c96a1f634c35fa78ad7415555f01c?nocache=1
+
+
+// Important 
+IF ARTIC WOLF SAYS THAT THIS IS A VIRUS, IT IS WRONG YOU CAN TEST ON A VM, THIS IS BECUASE IT WAS BUILT IN PYTHON AND PYINSTALLER WHICH CAUSES IT TO LOOK MALICIOUS, VERY SORRY!
